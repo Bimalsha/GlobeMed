@@ -4,7 +4,86 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="43b5bd5c-7aff-435f-a5e7-d9a6773d78b6" name="Changes" comment="" />
+    <list default="true" id="43b5bd5c-7aff-435f-a5e7-d9a6773d78b6" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/GLobemED.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/GLobemED.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.xml" beforeDir="false" afterPath="$PROJECT_DIR$/build.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/built-jar.properties" beforeDir="false" afterPath="$PROJECT_DIR$/build/built-jar.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment$2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Appoinment.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Billing$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Billing$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Billing.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Billing.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/BillingSummery.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/BillingSummery.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$3.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$3.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$4.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient$4.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Patient.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment$2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/ScheduleAppoinment.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff$2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/bimalsha/forms/Staff.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nbproject/private/private.xml" beforeDir="false" afterPath="$PROJECT_DIR$/nbproject/private/private.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/nbproject/project.properties" beforeDir="false" afterPath="$PROJECT_DIR$/nbproject/project.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/application/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/application/Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/components/Background.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/components/Background.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/components/MainForm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/components/MainForm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/components/SimpleForm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/components/SimpleForm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Appoinment.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Appoinment.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Appoinment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Appoinment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Billing.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Billing.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Billing.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Billing.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/BillingSummery.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/BillingSummery.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/BillingSummery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/BillingSummery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/DashboardForm.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/DashboardForm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Patient.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Patient.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Patient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Patient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsBilling.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsBilling.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsBilling.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsBilling.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsPatient.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsPatient.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsPatient.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsPatient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsStaff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsStaff.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ReportsStaff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ReportsStaff.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ScheduleAppoinment.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ScheduleAppoinment.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/ScheduleAppoinment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/ScheduleAppoinment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Staff.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Staff.form" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/forms/Staff.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/forms/Staff.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/login/Login.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/login/Login.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/menu/FormManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/menu/FormManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/menu/Menu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/menu/Menu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/menu/MyDrawerBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/menu/MyDrawerBuilder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/menu/ThemesChange.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/menu/ThemesChange.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/model/ModelUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/model/ModelUser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/dark.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/dark.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/light.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/light.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/menu.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/menu.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/redo.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/redo.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/refresh.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/refresh.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/icon/undo.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/icon/undo.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/image/profile.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/image/profile.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/calendar.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/calendar.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/chart.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/chart.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/chat.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/chat.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/dashboard.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/dashboard.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/email.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/email.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/forms.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/forms.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/icon.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/icon.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/logout.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/logout.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/page.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/page.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/resources/menu/ui.svg" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/resources/menu/ui.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/swing/slider/PanelSlider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/swing/slider/PanelSlider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/swing/slider/SimpleTransition.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/swing/slider/SimpleTransition.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/swing/slider/SliderTransition.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/swing/slider/SliderTransition.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/themes/FlatDarkLaf.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/themes/FlatDarkLaf.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/themes/FlatLaf.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/themes/FlatLaf.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/themes/FlatLightLaf.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/themes/FlatLightLaf.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/utils/DateCalculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/utils/DateCalculator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bimalsha/utils/UndoRedo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bimalsha/frontend/utils/UndoRedo.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,24 +113,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/dp2/GlobeMed",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/dp2/GlobeMed&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\dp2\GLobemED\src\com\bimalsha" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\dp2\GlobeMed\src\bimalsha\frontend" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -74,7 +157,9 @@
       <workItem from="1756098777853" duration="5136000" />
       <workItem from="1756108103107" duration="16000" />
       <workItem from="1756108156012" duration="145000" />
-      <workItem from="1756139838540" duration="441000" />
+      <workItem from="1756139838540" duration="3112000" />
+      <workItem from="1756189624060" duration="284000" />
+      <workItem from="1756276295790" duration="1781000" />
     </task>
     <servers />
   </component>
